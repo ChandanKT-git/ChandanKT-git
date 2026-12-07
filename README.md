@@ -4,7 +4,7 @@
 
 ---
 
-I'm a Computer Science undergraduate at Polaris School of Technology (2024–2028), focused on building production-grade backend systems and full-stack applications. I care about clean architecture, well-defined APIs, robust access control, and writing software that works reliably under real conditions.
+I'm a Computer Science undergraduate, focused on building production-grade backend systems and full-stack applications. I care about clean architecture, well-defined APIs, robust access control, and writing software that works reliably under real conditions.
 
 I am currently expanding into Machine Learning and Generative AI — learning the fundamentals methodically and integrating them alongside my core engineering work.
 
