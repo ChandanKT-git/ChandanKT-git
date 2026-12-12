@@ -1,138 +1,89 @@
 # Chandan K T
 
-**Software Engineering Student | Backend & Full-Stack Systems | B.Tech CSE (AI/ML)**
+**B.Tech CSE (AI/ML) · GSoC '26 Contributor @ Open Science Labs · Applied AI, ML Systems & Full-Stack**
 
----
+<samp><a href="https://linkedin.com/in/chandan-k-t/">LinkedIn</a> · <a href="mailto:cktofficial24@gmail.com">Email</a> · <a href="https://github.com/ChandanKT-git">GitHub</a></samp>
 
-I'm a Computer Science undergraduate, focused on building production-grade backend systems and full-stack applications. I care about clean architecture, well-defined APIs, robust access control, and writing software that works reliably under real conditions.
-
-I am currently expanding into Machine Learning and Generative AI — learning the fundamentals methodically and integrating them alongside my core engineering work.
-
----
-
-## What I Work On
-
-- **Backend Architecture** — REST API design, authentication, session management, role-based and object-level access control
-- **Full-Stack Development** — End-to-end applications with Django and MERN, from data modeling to deployment
-- **Real-Time Systems** — WebSocket-based collaboration, live chat, and signaling for multi-user applications
-- **Testing & Correctness** — Unit and property-based testing to validate system behavior
-- **ML & GenAI (Learning)** — Python-based data preprocessing, foundational ML models, and exploring LLM-based applications
-
----
-
-## Tech Stack
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-
-**Frameworks & Libraries**
-
-![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-
-**Databases & Cloud**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
-![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat&logo=cloudinary&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=flat&logo=render&logoColor=black)
-
-**Tools & Testing**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat&logo=pytest&logoColor=white)
+Building applied AI systems, verifiable ML/RAG pipelines, and full-stack developer tools in Python and TypeScript. Focused on grounded retrieval, model explainability, calibration, and reliable backend engineering.
 
 ---
 
 ## Featured Projects
 
-### Talint — Real-Time Collaborative Coding Platform
-
-A full-stack platform for conducting live technical interviews with synchronized code editing, built on the MERN stack.
-
-- Multi-user real-time code synchronization using WebSockets and Monaco Editor
-- Video calling and in-session chat for live interview workflows
-- REST APIs handling authentication, session creation, and room management
-- Deployed to production on Render
-
-**Stack:** React, Node.js, Express, MongoDB, WebSockets, Monaco Editor
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/ChandanKT-git/skin-lesion-classifier">DermaAI (<code>skin-lesion-classifier</code>)</a></b> · <a href="https://dermaai.139.84.144.176.sslip.io/">Live Demo</a><br><br>
+      Calibrated 7-class dermoscopy triage &amp; model-audit workstation fusing DINOv2-LoRA and ConvNeXt-Tiny (5-fold lesion-grouped CV on HAM10000, 0.943 macro ROC-AUC), with QualityGate, OOD domain gating, multi-backbone Grad-CAM consensus, and Visual RAG.<br><br>
+      <code>PyTorch</code> <code>DINOv2-LoRA</code> <code>FastAPI</code> <code>Next.js 16</code> <code>SQLite WAL</code>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/ChandanKT-git/intake-weave">intake-weave</a></b><br><br>
+      Local-first referral operations &amp; source-evidence review workbench. Bounded LangGraph pipeline with fail-closed source-span provenance (SHA-256, Unicode offsets, PDF/OCR bounding boxes), append-only review overlays, optional local Ollama/FAISS/PaddleOCR mode, and a 100-case benchmark.<br><br>
+      <code>Python</code> <code>FastAPI</code> <code>LangGraph</code> <code>Next.js 16</code> <code>SQLite</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/ChandanKT-git/FoundryAI">FoundryAI</a></b><br><br>
+      Autonomous AI software engineering platform with a 5-stage streaming pipeline (PRD → Architecture → Code → Tests → Review), multi-model routing via LiteLLM, seccomp-sandboxed test runner, live Unix-socket backend runtime, and 3-pane IDE workspace.<br><br>
+      <code>JavaScript</code> <code>Node.js</code> <code>React</code> <code>LiteLLM</code> <code>Seccomp</code>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/ChandanKT-git/CA-Copilot">CA AI CoPilot (<code>CA-Copilot</code>)</a></b> · <a href="https://ca-copilot-hazel.vercel.app/">Live Demo</a><br><br>
+      Two-stage Hybrid RAG (<code>bge-small-en-v1.5</code> ONNX + Okapi BM25 + RRF + cross-feature reranker) and deterministic Indian Tax Engine (AY 2025-26) for Form 16/26AS extraction, TDS discrepancy detection, and SSE Q&amp;A with Gemini/Groq failover.<br><br>
+      <code>Python</code> <code>FastAPI</code> <code>React 19</code> <code>MongoDB</code> <code>AWS S3</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/ChandanKT-git/keystra">Keystra</a></b><br><br>
+      CS typing and active-recall platform generating domain passages and PDF-grounded exercises via Groq + Instructor structured outputs with Langfuse observability, real-time caret telemetry, and keyboard error heatmaps.<br><br>
+      <code>React 19</code> <code>FastAPI</code> <code>MongoDB</code> <code>Groq</code> <code>Langfuse</code>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/ChandanKT-git/speech-command-recognition">Speech Command Recognition</a></b><br><br>
+      End-to-end PyTorch acoustic classification on Google Speech Commands v0.02 (108k recordings, 40-band MFCCs) with 7 controlled ablations (76.64% test accuracy, 0.7616 macro F1), phonetic error analysis, and a Streamlit demo.<br><br>
+      <code>PyTorch</code> <code>MFCC</code> <code>Python</code> <code>Streamlit</code>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### Project Collaboration Portal — Team Collaboration System
+## Open Source & Experience
 
-A Django-based project management system with granular access control and validated correctness through structured testing.
-
-- Role-based and object-level permissions using `django-guardian`
-- CRUD workflows for tasks, comments, file uploads, and notifications
-- Mentions, activity logging, and email-based alerts
-- Test suite built with Pytest covering unit and property-based tests
-
-**Stack:** Django, PostgreSQL, Tailwind CSS, Pytest
+- **Google Summer of Code '26 — [Open Science Labs (HiperHealth)](https://github.com/opencarestack/hph-medvision-channel)**: Built the `hph-medvision-channel` PyTorch ViT pipeline (TransformerCAM/AttentionRollout explainability, ModelRegistry, SNOMED confidence calibration, integration tests) and contributed ASGI security/CI improvements to [`hiperhealth`](https://github.com/opencarestack/hiperhealth).
+- **[darnitdevorg/darnit](https://github.com/darnitdevorg/darnit)** — 5 merged PRs: Codex/OpenCode/Cursor skill installation ([#852](https://github.com/darnitdevorg/darnit/pull/852)), OSPS baseline & threat-model fixes ([#827](https://github.com/darnitdevorg/darnit/pull/827), [#899](https://github.com/darnitdevorg/darnit/pull/899)), and sieve typing/config tests ([#832](https://github.com/darnitdevorg/darnit/pull/832), [#968](https://github.com/darnitdevorg/darnit/pull/968)).
+- **[kubernetes-sigs/headlamp](https://github.com/kubernetes-sigs/headlamp)** — Resolved GlobalSearch color-contrast violations to meet WCAG 2.1 AA ([#5514](https://github.com/kubernetes-sigs/headlamp/pull/5514)).
+- **[gc-os-ai/pyaptamer](https://github.com/gc-os-ai/pyaptamer)** — Refactored MCTS search to Python `logging` with Ruff enforcement & dataset doc fixes ([#477](https://github.com/gc-os-ai/pyaptamer/pull/477), [#538](https://github.com/gc-os-ai/pyaptamer/pull/538)).
+- **[learning-unlimited/ESP-Website](https://github.com/learning-unlimited/ESP-Website)** — Batch survey import and AdminCore test coverage ([#5149](https://github.com/learning-unlimited/ESP-Website/pull/5149), [#5110](https://github.com/learning-unlimited/ESP-Website/pull/5110)).
 
 ---
 
-### EduNexus — Mini Learning Management System
+## Tech Stack
 
-A role-based LMS supporting Admin, Instructor, and Student workflows, built as a structured MERN monorepo.
-
-- Role-based architecture enforcing distinct capabilities per user type
-- REST APIs for course management, enrollment, and user role assignment
-- Real-time chat and live session signaling using Socket.io
-- Secure media uploads integrated via Cloudinary
-
-**Stack:** MongoDB, Express, React, Node.js, Socket.io
-
----
-
-## Learning & Growth
-
-I approach learning by building — every new concept gets tested inside a working system.
-
-**Currently focused on:**
-- Machine Learning fundamentals — Python, data preprocessing, supervised learning models
-- Generative AI — exploring LLM-based application patterns and prompt engineering
-- Deepening backend engineering — system design patterns, caching strategies, and scaling considerations
-- Data Structures, Algorithms, DBMS, and OS fundamentals
-
-I'm building toward a point where ML and backend engineering intersect — intelligent systems backed by solid infrastructure.
+| Category | Technologies |
+| :--- | :--- |
+| **Languages & Core** | Python, TypeScript, JavaScript, SQL, Bash, Java |
+| **AI, ML & Retrieval** | PyTorch, DINOv2 / LoRA, Grad-CAM, LangGraph, Hybrid & Visual RAG (BM25 + RRF + FAISS), Instructor, Groq, Gemini, Langfuse |
+| **Web & Backend** | FastAPI, Django, Next.js 16, React 19, Node.js, Tailwind CSS, WebSockets / SSE |
+| **Data, Testing & Infra** | PostgreSQL, MongoDB, SQLite WAL, AWS S3, Parquet, Docker, Pytest, Playwright, Ruff |
 
 ---
 
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ChandanKT-git&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="GitHub Stats" height="170" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ChandanKT-git&show_icons=true&count_private=true&theme=github_dark&bg_color=00000000&hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=ChandanKT-git&show_icons=true&count_private=true&theme=default&bg_color=00000000&hide_border=true" />
+    <img src="https://github-readme-stats.vercel.app/api?username=ChandanKT-git&show_icons=true&count_private=true&theme=github_dark&bg_color=00000000&hide_border=true" alt="Chandan K T GitHub Stats" height="165" />
+  </picture>
   &nbsp;&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChandanKT-git&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" height="170" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ChandanKT-git&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
-
-## Connect
-
-- **GitHub:** [github.com/ChandanKT-git](https://github.com/ChandanKT-git)
-- **LinkedIn:** [linkedin.com/in/chandan-k-t/](https://linkedin.com/in/chandan-k-t/)
-- **Email:** [cktofficial24@gmail.com](mailto:cktofficial24@gmail.com)
-
----
-
-<p align="center">
-  <em>Open to internships, collaborations, and backend/full-stack engineering opportunities.</em>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ChandanKT-git&layout=compact&theme=github_dark&bg_color=00000000&hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ChandanKT-git&layout=compact&theme=default&bg_color=00000000&hide_border=true" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChandanKT-git&layout=compact&theme=github_dark&bg_color=00000000&hide_border=true" alt="Top Languages" height="165" />
+  </picture>
 </p>
