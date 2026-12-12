@@ -1,6 +1,6 @@
 # Chandan K T
 
-**B.Tech CSE (AI/ML) · GSoC '26 Contributor @ Open Science Labs · Applied AI, ML Systems & Full-Stack**
+**B.Tech CSE (AI/ML) · GSoC '26 Contributor @Open Science Labs · Applied AI, ML Systems & Full-Stack**
 
 <samp><a href="https://linkedin.com/in/chandan-k-t/">LinkedIn</a> · <a href="mailto:cktofficial24@gmail.com">Email</a> · <a href="https://github.com/ChandanKT-git">GitHub</a></samp>
 
