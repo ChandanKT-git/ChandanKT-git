@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/opencarestack/hph-medvision-channel"><img src="https://img.shields.io/badge/GSoC_'26-Open_Science_Labs-0284c7?style=for-the-badge&logo=googlesummerofcode&logoColor=white" alt="GSoC '26 Open Science Labs" /></a>
+  <a href="https://github.com/opencarestack/hph-medvision-channel"><img src="https://img.shields.io/badge/GSoC_'26-Open_Science_Labs-FBBC05?style=for-the-badge&logo=googlesummerofcode&logoColor=FBBC05&labelColor=1e293b" alt="GSoC '26 Open Science Labs" /></a>
   <a href="https://linkedin.com/in/chandan-k-t/"><img src="https://img.shields.io/badge/LinkedIn-Chandan_K_T-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:cktofficial24@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-1e293b?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email" /></a>
   <a href="https://github.com/ChandanKT-git?tab=followers"><img src="https://img.shields.io/github/followers/ChandanKT-git?style=for-the-badge&color=0f172a&labelColor=1e3a8a&logo=github" alt="GitHub Followers" /></a>
@@ -56,6 +56,10 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/ChandanKT-git/FoundryAI">
+        <img src="assets/foundryai.png" width="100%" alt="FoundryAI" />
+      </a>
+      <br><br>
       <b><a href="https://github.com/ChandanKT-git/FoundryAI">FoundryAI</a></b>
       <br>
       <a href="https://github.com/ChandanKT-git/FoundryAI"><img src="https://img.shields.io/badge/Repo-1e293b?style=flat-square&logo=github&logoColor=white" alt="Repo" /></a>
@@ -65,6 +69,10 @@
       <code>JavaScript</code> <code>Node.js</code> <code>React</code> <code>LiteLLM</code> <code>Seccomp</code>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/ChandanKT-git/CA-Copilot">
+        <img src="assets/ca-copilot.png" width="100%" alt="CA AI CoPilot" />
+      </a>
+      <br><br>
       <b><a href="https://github.com/ChandanKT-git/CA-Copilot">CA AI CoPilot (<code>CA-Copilot</code>)</a></b>
       <br>
       <a href="https://ca-copilot-hazel.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-0284c7?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
@@ -77,6 +85,10 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/ChandanKT-git/keystra">
+        <img src="assets/keystra.png" width="100%" alt="Keystra" />
+      </a>
+      <br><br>
       <b><a href="https://github.com/ChandanKT-git/keystra">Keystra</a></b>
       <br>
       <a href="https://github.com/ChandanKT-git/keystra"><img src="https://img.shields.io/badge/Repo-1e293b?style=flat-square&logo=github&logoColor=white" alt="Repo" /></a>
@@ -86,6 +98,10 @@
       <code>React 19</code> <code>FastAPI</code> <code>MongoDB</code> <code>Groq</code> <code>Langfuse</code>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/ChandanKT-git/speech-command-recognition">
+        <img src="assets/speech-command.png" width="100%" alt="Speech Command Recognition" />
+      </a>
+      <br><br>
       <b><a href="https://github.com/ChandanKT-git/speech-command-recognition">Speech Command Recognition</a></b>
       <br>
       <a href="https://github.com/ChandanKT-git/speech-command-recognition"><img src="https://img.shields.io/badge/Repo-1e293b?style=flat-square&logo=github&logoColor=white" alt="Repo" /></a>
@@ -113,9 +129,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,js,pytorch,fastapi,django,nextjs,react,nodejs,tailwind,postgres,mongodb,sqlite,aws,docker,git&perline=8&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,ts,js,pytorch,fastapi,django,nextjs,react,nodejs,tailwind,postgres,mongodb,sqlite,aws,docker,git&perline=8&theme=light" />
-    <img src="https://skillicons.dev/icons?i=py,ts,js,pytorch,fastapi,django,nextjs,react,nodejs,tailwind,postgres,mongodb,sqlite,aws,docker,git&perline=8&theme=dark" alt="Tech Stack Icons" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Cjava%2Cbash%2Cpytorch%2Cfastapi%2Cdjango%2Cnextjs%2Creact%2Cnodejs%2Ctailwind%2Cpostgres%2Cmongodb%2Csqlite%2Caws%2Cdocker%2Cgit&perline=9&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Cjava%2Cbash%2Cpytorch%2Cfastapi%2Cdjango%2Cnextjs%2Creact%2Cnodejs%2Ctailwind%2Cpostgres%2Cmongodb%2Csqlite%2Caws%2Cdocker%2Cgit&perline=9&theme=light" />
+    <img src="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Cjava%2Cbash%2Cpytorch%2Cfastapi%2Cdjango%2Cnextjs%2Creact%2Cnodejs%2Ctailwind%2Cpostgres%2Cmongodb%2Csqlite%2Caws%2Cdocker%2Cgit&perline=9&theme=dark" alt="Tech Stack Icons" />
   </picture>
 </p>
 
