@@ -1,10 +1,24 @@
-# Chandan K T
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0284c7&height=190&section=header&text=Chandan%20K%20T&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Applied%20AI%20%E2%80%A2%20ML%20Systems%20%E2%80%A2%20Full-Stack&descAlignY=62&descSize=16&animation=fadeIn" width="100%" alt="Chandan K T Header Banner" />
+</p>
 
-**B.Tech CSE (AI/ML) · GSoC '26 Contributor @Open Science Labs · Applied AI, ML Systems & Full-Stack**
+<p align="center">
+  <a href="https://github.com/ChandanKT-git">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=GSoC+'26+Contributor+@+Open+Science+Labs;Building+Verifiable+AI,+RAG+%26+ML+Systems;PyTorch+%E2%80%A2+FastAPI+%E2%80%A2+Next.js+%E2%80%A2+Open+Source" alt="Typing SVG" />
+  </a>
+</p>
 
-<samp><a href="https://linkedin.com/in/chandan-k-t/">LinkedIn</a> · <a href="mailto:cktofficial24@gmail.com">Email</a> · <a href="https://github.com/ChandanKT-git">GitHub</a></samp>
+<p align="center">
+  <a href="https://github.com/opencarestack/hph-medvision-channel"><img src="https://img.shields.io/badge/GSoC_'26-Open_Science_Labs-0284c7?style=for-the-badge&logo=googlesummerofcode&logoColor=white" alt="GSoC '26 Open Science Labs" /></a>
+  <a href="https://linkedin.com/in/chandan-k-t/"><img src="https://img.shields.io/badge/LinkedIn-Chandan_K_T-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:cktofficial24@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-1e293b?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email" /></a>
+  <a href="https://github.com/ChandanKT-git?tab=followers"><img src="https://img.shields.io/github/followers/ChandanKT-git?style=for-the-badge&color=0f172a&labelColor=1e3a8a&logo=github" alt="GitHub Followers" /></a>
+</p>
 
-Building applied AI systems, verifiable ML/RAG pipelines, and full-stack developer tools in Python and TypeScript. Focused on grounded retrieval, model explainability, calibration, and reliable backend engineering.
+<p align="center">
+  Building applied AI systems, verifiable ML/RAG pipelines, and full-stack developer tools in Python and TypeScript.<br>
+  Focused on grounded retrieval, model explainability, calibration, and reliable backend engineering.
+</p>
 
 ---
 
@@ -13,37 +27,71 @@ Building applied AI systems, verifiable ML/RAG pipelines, and full-stack develop
 <table>
   <tr>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/ChandanKT-git/skin-lesion-classifier">DermaAI (<code>skin-lesion-classifier</code>)</a></b> · <a href="https://dermaai.139.84.144.176.sslip.io/">Live Demo</a><br><br>
-      Calibrated 7-class dermoscopy triage &amp; model-audit workstation fusing DINOv2-LoRA and ConvNeXt-Tiny (5-fold lesion-grouped CV on HAM10000, 0.943 macro ROC-AUC), with QualityGate, OOD domain gating, multi-backbone Grad-CAM consensus, and Visual RAG.<br><br>
+      <a href="https://github.com/ChandanKT-git/skin-lesion-classifier">
+        <img src="https://raw.githubusercontent.com/ChandanKT-git/skin-lesion-classifier/HEAD/docs/screenshots/03_doctor_workspace.png" width="100%" alt="DermaAI Doctor Workspace" />
+      </a>
+      <br><br>
+      <b><a href="https://github.com/ChandanKT-git/skin-lesion-classifier">DermaAI (<code>skin-lesion-classifier</code>)</a></b>
+      <br>
+      <a href="https://dermaai.139.84.144.176.sslip.io/"><img src="https://img.shields.io/badge/Live_Demo-0284c7?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Demo" /></a>
+      <a href="https://github.com/ChandanKT-git/skin-lesion-classifier"><img src="https://img.shields.io/badge/Repo-1e293b?style=flat-square&logo=github&logoColor=white" alt="Repo" /></a>
+      <br><br>
+      Calibrated 7-class dermoscopy triage &amp; model-audit workstation fusing DINOv2-LoRA and ConvNeXt-Tiny (5-fold lesion-grouped CV on HAM10000, 0.943 macro ROC-AUC), with QualityGate, OOD domain gating, multi-backbone Grad-CAM consensus, and Visual RAG.
+      <br><br>
       <code>PyTorch</code> <code>DINOv2-LoRA</code> <code>FastAPI</code> <code>Next.js 16</code> <code>SQLite WAL</code>
     </td>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/ChandanKT-git/intake-weave">intake-weave</a></b><br><br>
-      Local-first referral operations &amp; source-evidence review workbench. Bounded LangGraph pipeline with fail-closed source-span provenance (SHA-256, Unicode offsets, PDF/OCR bounding boxes), append-only review overlays, optional local Ollama/FAISS/PaddleOCR mode, and a 100-case benchmark.<br><br>
+      <a href="https://github.com/ChandanKT-git/intake-weave">
+        <img src="https://raw.githubusercontent.com/ChandanKT-git/intake-weave/HEAD/docs/assets/case-workbench.png" width="100%" alt="intake-weave Case Workbench" />
+      </a>
+      <br><br>
+      <b><a href="https://github.com/ChandanKT-git/intake-weave">intake-weave</a></b>
+      <br>
+      <a href="https://github.com/ChandanKT-git/intake-weave"><img src="https://img.shields.io/badge/Repo-1e293b?style=flat-square&logo=github&logoColor=white" alt="Repo" /></a>
+      <br><br>
+      Local-first referral operations &amp; source-evidence review workbench. Bounded LangGraph pipeline with fail-closed source-span provenance (SHA-256, Unicode offsets, PDF/OCR bounding boxes), append-only review overlays, optional local Ollama/FAISS/PaddleOCR mode, and a 100-case benchmark.
+      <br><br>
       <code>Python</code> <code>FastAPI</code> <code>LangGraph</code> <code>Next.js 16</code> <code>SQLite</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/ChandanKT-git/FoundryAI">FoundryAI</a></b><br><br>
-      Autonomous AI software engineering platform with a 5-stage streaming pipeline (PRD → Architecture → Code → Tests → Review), multi-model routing via LiteLLM, seccomp-sandboxed test runner, live Unix-socket backend runtime, and 3-pane IDE workspace.<br><br>
+      <b><a href="https://github.com/ChandanKT-git/FoundryAI">FoundryAI</a></b>
+      <br>
+      <a href="https://github.com/ChandanKT-git/FoundryAI"><img src="https://img.shields.io/badge/Repo-1e293b?style=flat-square&logo=github&logoColor=white" alt="Repo" /></a>
+      <br><br>
+      Autonomous AI software engineering platform with a 5-stage streaming pipeline (PRD → Architecture → Code → Tests → Review), multi-model routing via LiteLLM, seccomp-sandboxed test runner, live Unix-socket backend runtime, and 3-pane IDE workspace.
+      <br><br>
       <code>JavaScript</code> <code>Node.js</code> <code>React</code> <code>LiteLLM</code> <code>Seccomp</code>
     </td>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/ChandanKT-git/CA-Copilot">CA AI CoPilot (<code>CA-Copilot</code>)</a></b> · <a href="https://ca-copilot-hazel.vercel.app/">Live Demo</a><br><br>
-      Two-stage Hybrid RAG (<code>bge-small-en-v1.5</code> ONNX + Okapi BM25 + RRF + cross-feature reranker) and deterministic Indian Tax Engine (AY 2025-26) for Form 16/26AS extraction, TDS discrepancy detection, and SSE Q&amp;A with Gemini/Groq failover.<br><br>
+      <b><a href="https://github.com/ChandanKT-git/CA-Copilot">CA AI CoPilot (<code>CA-Copilot</code>)</a></b>
+      <br>
+      <a href="https://ca-copilot-hazel.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-0284c7?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+      <a href="https://github.com/ChandanKT-git/CA-Copilot"><img src="https://img.shields.io/badge/Repo-1e293b?style=flat-square&logo=github&logoColor=white" alt="Repo" /></a>
+      <br><br>
+      Two-stage Hybrid RAG (<code>bge-small-en-v1.5</code> ONNX + Okapi BM25 + RRF + cross-feature reranker) and deterministic Indian Tax Engine (AY 2025-26) for Form 16/26AS extraction, TDS discrepancy detection, and SSE Q&amp;A with Gemini/Groq failover.
+      <br><br>
       <code>Python</code> <code>FastAPI</code> <code>React 19</code> <code>MongoDB</code> <code>AWS S3</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/ChandanKT-git/keystra">Keystra</a></b><br><br>
-      CS typing and active-recall platform generating domain passages and PDF-grounded exercises via Groq + Instructor structured outputs with Langfuse observability, real-time caret telemetry, and keyboard error heatmaps.<br><br>
+      <b><a href="https://github.com/ChandanKT-git/keystra">Keystra</a></b>
+      <br>
+      <a href="https://github.com/ChandanKT-git/keystra"><img src="https://img.shields.io/badge/Repo-1e293b?style=flat-square&logo=github&logoColor=white" alt="Repo" /></a>
+      <br><br>
+      CS typing and active-recall platform generating domain passages and PDF-grounded exercises via Groq + Instructor structured outputs with Langfuse observability, real-time caret telemetry, and keyboard error heatmaps.
+      <br><br>
       <code>React 19</code> <code>FastAPI</code> <code>MongoDB</code> <code>Groq</code> <code>Langfuse</code>
     </td>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/ChandanKT-git/speech-command-recognition">Speech Command Recognition</a></b><br><br>
-      End-to-end PyTorch acoustic classification on Google Speech Commands v0.02 (108k recordings, 40-band MFCCs) with 7 controlled ablations (76.64% test accuracy, 0.7616 macro F1), phonetic error analysis, and a Streamlit demo.<br><br>
+      <b><a href="https://github.com/ChandanKT-git/speech-command-recognition">Speech Command Recognition</a></b>
+      <br>
+      <a href="https://github.com/ChandanKT-git/speech-command-recognition"><img src="https://img.shields.io/badge/Repo-1e293b?style=flat-square&logo=github&logoColor=white" alt="Repo" /></a>
+      <br><br>
+      End-to-end PyTorch acoustic classification on Google Speech Commands v0.02 (108k recordings, 40-band MFCCs) with 7 controlled ablations (76.64% test accuracy, 0.7616 macro F1), phonetic error analysis, and a Streamlit demo.
+      <br><br>
       <code>PyTorch</code> <code>MFCC</code> <code>Python</code> <code>Streamlit</code>
     </td>
   </tr>
@@ -63,6 +111,17 @@ Building applied AI systems, verifiable ML/RAG pipelines, and full-stack develop
 
 ## Tech Stack
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,js,pytorch,fastapi,django,nextjs,react,nodejs,tailwind,postgres,mongodb,sqlite,aws,docker,git&perline=8&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,ts,js,pytorch,fastapi,django,nextjs,react,nodejs,tailwind,postgres,mongodb,sqlite,aws,docker,git&perline=8&theme=light" />
+    <img src="https://skillicons.dev/icons?i=py,ts,js,pytorch,fastapi,django,nextjs,react,nodejs,tailwind,postgres,mongodb,sqlite,aws,docker,git&perline=8&theme=dark" alt="Tech Stack Icons" />
+  </picture>
+</p>
+
+<details>
+<summary><b>Full AI/ML, Retrieval &amp; Testing Stack</b></summary>
+
 | Category | Technologies |
 | :--- | :--- |
 | **Languages & Core** | Python, TypeScript, JavaScript, SQL, Bash, Java |
@@ -70,20 +129,34 @@ Building applied AI systems, verifiable ML/RAG pipelines, and full-stack develop
 | **Web & Backend** | FastAPI, Django, Next.js 16, React 19, Node.js, Tailwind CSS, WebSockets / SSE |
 | **Data, Testing & Infra** | PostgreSQL, MongoDB, SQLite WAL, AWS S3, Parquet, Docker, Pytest, Playwright, Ruff |
 
+</details>
+
 ---
 
-## GitHub Stats
+## GitHub Analytics
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ChandanKT-git&show_icons=true&count_private=true&theme=github_dark&bg_color=00000000&hide_border=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=ChandanKT-git&show_icons=true&count_private=true&theme=default&bg_color=00000000&hide_border=true" />
-    <img src="https://github-readme-stats.vercel.app/api?username=ChandanKT-git&show_icons=true&count_private=true&theme=github_dark&bg_color=00000000&hide_border=true" alt="Chandan K T GitHub Stats" height="165" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ChandanKT-git&show_icons=true&count_private=true&theme=github_dark&bg_color=00000000&hide_border=true&title_color=38bdf8&icon_color=38bdf8" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=ChandanKT-git&show_icons=true&count_private=true&theme=default&bg_color=00000000&hide_border=true&title_color=0284c7&icon_color=0284c7" />
+    <img src="https://github-readme-stats.vercel.app/api?username=ChandanKT-git&show_icons=true&count_private=true&theme=github_dark&bg_color=00000000&hide_border=true&title_color=38bdf8&icon_color=38bdf8" alt="Chandan K T GitHub Stats" height="165" />
   </picture>
   &nbsp;&nbsp;
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ChandanKT-git&layout=compact&theme=github_dark&bg_color=00000000&hide_border=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ChandanKT-git&layout=compact&theme=default&bg_color=00000000&hide_border=true" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChandanKT-git&layout=compact&theme=github_dark&bg_color=00000000&hide_border=true" alt="Top Languages" height="165" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ChandanKT-git&layout=compact&theme=github_dark&bg_color=00000000&hide_border=true&title_color=38bdf8" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ChandanKT-git&layout=compact&theme=default&bg_color=00000000&hide_border=true&title_color=0284c7" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChandanKT-git&layout=compact&theme=github_dark&bg_color=00000000&hide_border=true&title_color=38bdf8" alt="Top Languages" height="165" />
   </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=ChandanKT-git&hide_border=true&background=00000000&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=e2e8f0&currStreakNum=e2e8f0&sideNums=e2e8f0&dates=94a3b8&stroke=334155" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=ChandanKT-git&hide_border=true&background=00000000&ring=0284C7&fire=0284C7&currStreakLabel=0284C7&sideLabels=1e293b&currStreakNum=1e293b&sideNums=1e293b&dates=475569&stroke=cbd5e1" />
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=ChandanKT-git&hide_border=true&background=00000000&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=e2e8f0&currStreakNum=e2e8f0&sideNums=e2e8f0&dates=94a3b8&stroke=334155" alt="GitHub Streak" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0284c7&height=100&section=footer" width="100%" alt="Footer Wave" />
 </p>
